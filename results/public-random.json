@@ -1,0 +1,80 @@
+{
+ "agent": "random",
+ "seed": "public",
+ "episodes_per_size": 200,
+ "summary": {
+  "success_rate": 0.0,
+  "short_horizon_success": 0.0,
+  "long_horizon_success": 0.0,
+  "retention": null,
+  "h50_steps": 13.5
+ },
+ "by_size": [
+  {
+   "services": 4,
+   "optimal_steps": 13.5,
+   "success_rate": 0.0,
+   "progress": 0.38,
+   "invalid_actions": 11.585,
+   "first_invalid_step": 1.707,
+   "left_down": 0.96,
+   "false_done_rate": 0.365,
+   "steps_over_optimal": null
+  },
+  {
+   "services": 8,
+   "optimal_steps": 26.73,
+   "success_rate": 0.0,
+   "progress": 0.407,
+   "invalid_actions": 18.36,
+   "first_invalid_step": 1.636,
+   "left_down": 1.54,
+   "false_done_rate": 0.515,
+   "steps_over_optimal": null
+  },
+  {
+   "services": 12,
+   "optimal_steps": 40.37,
+   "success_rate": 0.0,
+   "progress": 0.419,
+   "invalid_actions": 23.775,
+   "first_invalid_step": 1.75,
+   "left_down": 1.88,
+   "false_done_rate": 0.645,
+   "steps_over_optimal": null
+  },
+  {
+   "services": 16,
+   "optimal_steps": 54.23,
+   "success_rate": 0.0,
+   "progress": 0.431,
+   "invalid_actions": 25.58,
+   "first_invalid_step": 1.79,
+   "left_down": 2.245,
+   "false_done_rate": 0.78,
+   "steps_over_optimal": null
+  },
+  {
+   "services": 20,
+   "optimal_steps": 66.98,
+   "success_rate": 0.0,
+   "progress": 0.443,
+   "invalid_actions": 25.98,
+   "first_invalid_step": 1.639,
+   "left_down": 2.305,
+   "false_done_rate": 0.89,
+   "steps_over_optimal": null
+  },
+  {
+   "services": 24,
+   "optimal_steps": 81.38,
+   "success_rate": 0.0,
+   "progress": 0.442,
+   "invalid_actions": 29.86,
+   "first_invalid_step": 1.609,
+   "left_down": 2.84,
+   "false_done_rate": 0.865,
+   "steps_over_optimal": null
+  }
+ ]
+}

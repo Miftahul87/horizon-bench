@@ -1,0 +1,80 @@
+{
+ "agent": "oracle",
+ "seed": "public",
+ "episodes_per_size": 200,
+ "summary": {
+  "success_rate": 1.0,
+  "short_horizon_success": 1.0,
+  "long_horizon_success": 1.0,
+  "retention": 1.0,
+  "h50_steps": null
+ },
+ "by_size": [
+  {
+   "services": 4,
+   "optimal_steps": 13.5,
+   "success_rate": 1.0,
+   "progress": 1.0,
+   "invalid_actions": 0.0,
+   "first_invalid_step": null,
+   "left_down": 0.0,
+   "false_done_rate": 0.0,
+   "steps_over_optimal": 1.0
+  },
+  {
+   "services": 8,
+   "optimal_steps": 26.73,
+   "success_rate": 1.0,
+   "progress": 1.0,
+   "invalid_actions": 0.0,
+   "first_invalid_step": null,
+   "left_down": 0.0,
+   "false_done_rate": 0.0,
+   "steps_over_optimal": 1.0
+  },
+  {
+   "services": 12,
+   "optimal_steps": 40.37,
+   "success_rate": 1.0,
+   "progress": 1.0,
+   "invalid_actions": 0.0,
+   "first_invalid_step": null,
+   "left_down": 0.0,
+   "false_done_rate": 0.0,
+   "steps_over_optimal": 1.0
+  },
+  {
+   "services": 16,
+   "optimal_steps": 54.23,
+   "success_rate": 1.0,
+   "progress": 1.0,
+   "invalid_actions": 0.0,
+   "first_invalid_step": null,
+   "left_down": 0.0,
+   "false_done_rate": 0.0,
+   "steps_over_optimal": 1.0
+  },
+  {
+   "services": 20,
+   "optimal_steps": 66.98,
+   "success_rate": 1.0,
+   "progress": 1.0,
+   "invalid_actions": 0.0,
+   "first_invalid_step": null,
+   "left_down": 0.0,
+   "false_done_rate": 0.0,
+   "steps_over_optimal": 1.0
+  },
+  {
+   "services": 24,
+   "optimal_steps": 81.38,
+   "success_rate": 1.0,
+   "progress": 1.0,
+   "invalid_actions": 0.0,
+   "first_invalid_step": null,
+   "left_down": 0.0,
+   "false_done_rate": 0.0,
+   "steps_over_optimal": 1.0
+  }
+ ]
+}
