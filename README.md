@@ -1,5 +1,7 @@
 # horizon-bench
 
+[![ci](https://github.com/Miftahul87/horizon-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/Miftahul87/horizon-bench/actions/workflows/ci.yml)
+
 A harness that measures **how an agent's reliability changes as the task gets
 longer**, and reports why it failed, not only whether it did.
 
