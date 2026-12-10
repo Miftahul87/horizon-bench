@@ -16,6 +16,15 @@ horizon, from about 14 actions (4 services) to about 81 (24 services).
 Everything is generated from a seed and fully deterministic. Standard library
 only.
 
+## Install
+
+```bash
+pip install git+https://github.com/Miftahul87/horizon-bench
+horizonbench --help
+```
+
+Python 3.11+. You can also run it from a checkout with `python -m`.
+
 ## What gets measured
 
 Per horizon and overall:
